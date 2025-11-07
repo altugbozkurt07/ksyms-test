@@ -1,0 +1,6 @@
+[build]
+target = "bpfel-unknown-none"
+rustflags = "-C debuginfo=2 -C link-arg=--btf -C link-arg=--dump-module -C link-arg=/tmp/kyms -C link-arg=--log-level=warn" 
+
+[unstable]
+build-std = ["core"]
